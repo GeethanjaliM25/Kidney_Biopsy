@@ -1,0 +1,5 @@
+Model,CV_MacroF1,Test_Accuracy,Test_MacroF1,High_Recall
+Logistic Regression,1.000±0.000,1.0,1.0,1.0
+SVM,1.000±0.000,1.0,1.0,1.0
+Random Forest,1.000±0.000,1.0,1.0,1.0
+XGBoost,0.894±0.082,1.0,1.0,1.0

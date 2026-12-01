@@ -1,0 +1,33 @@
+{
+  "Clinical": [
+    "Age",
+    "Sex",
+    "Biopsy_Indication",
+    "SLE",
+    "Diabetes",
+    "Anticoagulant_Use",
+    "Systolic_BP_mmHg",
+    "Diastolic_BP_mmHg",
+    "MAP_mmHg",
+    "Pulse_Pressure_mmHg"
+  ],
+  "Laboratory": [
+    "Hemoglobin_g_dL",
+    "Platelets_per_uL",
+    "Creatinine_mg_dL",
+    "eGFR_mL_min_1_73m2",
+    "PT_seconds",
+    "INR",
+    "aPTT_seconds",
+    "Fibrinogen_mg_dL",
+    "Urine_Blood",
+    "Serum_Albumin_g_dL",
+    "eGFR_Category"
+  ],
+  "Ultrasound structured": [
+    "Renal_Vascularity",
+    "Cortical_Echogenicity",
+    "Cortical_Thickness_mm",
+    "Kidney_Size_cm"
+  ]
+}

@@ -1,0 +1,61 @@
+Patient_ID,Demo_Bleeding_Risk_Label,Biopsy_Attempts,Post_Biopsy_Bleeding_Grade,Bleeding_Onset,Transfusion_Required,Intervention_Required,Additional_Hospital_Days
+P001,High,2,Major,6–24 h,No,Yes,2
+P002,Low,1,None,No bleeding event,No,No,0
+P003,Low,1,None,No bleeding event,No,No,0
+P004,High,1,Major,Within 6 h,No,No,3
+P005,Low,1,None,No bleeding event,No,No,0
+P006,Low,1,None,No bleeding event,No,No,0
+P007,High,1,Major,Within 6 h,Yes,Yes,5
+P008,Low,1,None,No bleeding event,No,No,0
+P009,Moderate,1,None,No bleeding event,No,No,2
+P010,High,2,Major,6–24 h,No,Yes,5
+P011,Moderate,1,None,No bleeding event,No,No,1
+P012,Moderate,1,Minor,6–24 h,No,No,1
+P013,Low,1,None,No bleeding event,No,No,0
+P014,High,1,Major,Within 6 h,No,Yes,2
+P015,Low,1,None,No bleeding event,No,No,0
+P016,Moderate,1,Minor,Within 6 h,No,No,0
+P017,Low,1,None,No bleeding event,No,No,0
+P018,Low,1,None,No bleeding event,No,No,0
+P019,High,1,Minor,6–24 h,No,Yes,3
+P020,Moderate,1,Minor,Within 6 h,No,No,1
+P021,Moderate,1,Minor,Within 6 h,No,No,0
+P022,High,1,Major,6–24 h,No,Yes,4
+P023,Low,1,None,No bleeding event,No,No,0
+P024,Low,2,None,No bleeding event,No,No,0
+P025,High,1,Minor,Within 6 h,Yes,No,3
+P026,High,1,Major,Within 6 h,Yes,Yes,4
+P027,Moderate,1,Minor,Within 6 h,No,No,0
+P028,Low,1,None,No bleeding event,No,No,0
+P029,High,2,Major,6–24 h,Yes,Yes,3
+P030,Moderate,1,None,No bleeding event,No,Yes,0
+P031,High,1,Minor,Within 6 h,Yes,Yes,3
+P032,Low,1,None,No bleeding event,No,No,0
+P033,High,1,Major,6–24 h,Yes,Yes,4
+P034,Moderate,1,Minor,Within 6 h,No,Yes,2
+P035,Low,1,None,No bleeding event,No,No,0
+P036,High,1,Major,6–24 h,No,Yes,5
+P037,Moderate,1,Minor,Within 6 h,No,No,0
+P038,Moderate,1,Minor,Within 6 h,No,No,2
+P039,Low,1,None,No bleeding event,No,No,0
+P040,High,1,Major,Within 6 h,Yes,No,2
+P041,Moderate,1,None,No bleeding event,No,Yes,0
+P042,Moderate,1,Minor,Within 6 h,No,No,1
+P043,Low,1,None,No bleeding event,No,No,0
+P044,Moderate,1,Minor,Within 6 h,No,No,1
+P045,Low,1,None,No bleeding event,No,No,0
+P046,Low,1,None,No bleeding event,No,No,0
+P047,Moderate,1,Minor,Within 6 h,No,No,0
+P048,High,1,Minor,6–24 h,No,Yes,4
+P049,High,1,Major,Within 6 h,No,Yes,4
+P050,Moderate,1,None,No bleeding event,No,No,1
+P051,High,1,Major,Within 6 h,No,No,4
+P052,Low,1,None,No bleeding event,No,No,0
+P053,Moderate,1,None,No bleeding event,No,No,0
+P054,Moderate,1,Minor,6–24 h,No,Yes,1
+P055,High,1,Major,Within 6 h,No,Yes,3
+P056,Moderate,1,Minor,6–24 h,No,Yes,1
+P057,High,1,Major,6–24 h,No,Yes,2
+P058,Moderate,2,Minor,Within 6 h,No,No,2
+P059,Low,1,None,No bleeding event,No,No,0
+P060,High,1,Minor,Within 6 h,No,No,3

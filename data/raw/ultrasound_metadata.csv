@@ -1,0 +1,61 @@
+Patient_ID,Renal_Vascularity,Cortical_Echogenicity,Cortical_Thickness_mm,Kidney_Size_cm,Demo_US_Risk_Features
+P001,Abnormal,Markedly increased,5.8,8.6,High
+P002,Normal,Normal,10.5,10.7,Low
+P003,Normal,Normal,10.1,9.5,Low
+P004,Abnormal,Increased,5.9,8.4,High
+P005,Normal,Normal,8.4,10.3,Low
+P006,Normal,Normal,9.8,10.0,Low
+P007,Abnormal,Increased,6.3,8.3,High
+P008,Normal,Normal,10.2,10.6,Low
+P009,Moderate,Normal,6.6,9.8,Moderate
+P010,Moderate,Increased,6.2,10.1,High
+P011,Normal,Normal,8.0,9.8,Moderate
+P012,Normal,Normal,7.5,10.1,Moderate
+P013,Normal,Normal,8.2,10.2,Low
+P014,Abnormal,Markedly increased,7.1,8.4,High
+P015,Normal,Normal,8.7,11.2,Low
+P016,Moderate,Increased,7.2,9.7,Moderate
+P017,Normal,Normal,8.0,9.7,Low
+P018,Normal,Normal,9.0,10.0,Low
+P019,Moderate,Markedly increased,7.3,9.8,High
+P020,Moderate,Normal,6.2,9.4,Moderate
+P021,Normal,Normal,6.4,9.9,Moderate
+P022,Abnormal,Markedly increased,6.2,9.7,High
+P023,Normal,Normal,10.2,9.8,Low
+P024,Normal,Normal,8.8,11.0,Low
+P025,Moderate,Markedly increased,6.2,7.4,High
+P026,Abnormal,Markedly increased,5.9,7.4,High
+P027,Moderate,Increased,6.9,11.1,Moderate
+P028,Normal,Normal,10.7,10.6,Low
+P029,Abnormal,Markedly increased,5.9,9.0,High
+P030,Moderate,Increased,8.3,11.0,Moderate
+P031,Abnormal,Increased,5.5,8.4,High
+P032,Normal,Normal,9.1,10.1,Low
+P033,Abnormal,Markedly increased,6.5,9.0,High
+P034,Moderate,Normal,6.8,9.1,Moderate
+P035,Normal,Normal,10.4,10.8,Low
+P036,Abnormal,Markedly increased,6.8,8.7,High
+P037,Moderate,Increased,6.6,9.4,Moderate
+P038,Moderate,Increased,8.5,9.8,Moderate
+P039,Normal,Normal,10.8,11.1,Low
+P040,Abnormal,Markedly increased,6.2,9.0,High
+P041,Normal,Increased,5.8,9.9,Moderate
+P042,Moderate,Increased,7.5,10.2,Moderate
+P043,Normal,Normal,9.4,11.2,Low
+P044,Moderate,Normal,7.8,10.1,Moderate
+P045,Normal,Normal,8.3,10.6,Low
+P046,Normal,Normal,10.6,10.9,Low
+P047,Normal,Normal,7.6,10.4,Moderate
+P048,Abnormal,Markedly increased,4.7,9.1,High
+P049,Abnormal,Increased,5.6,8.9,High
+P050,Normal,Increased,8.2,9.3,Moderate
+P051,Abnormal,Increased,6.4,8.8,High
+P052,Normal,Normal,10.4,10.7,Low
+P053,Moderate,Normal,7.2,9.9,Moderate
+P054,Moderate,Increased,8.5,10.0,Moderate
+P055,Abnormal,Markedly increased,5.8,8.9,High
+P056,Moderate,Normal,7.9,9.3,Moderate
+P057,Abnormal,Markedly increased,5.4,7.0,High
+P058,Moderate,Increased,7.7,10.5,Moderate
+P059,Normal,Normal,9.8,10.9,Low
+P060,Abnormal,Markedly increased,4.7,8.3,High

@@ -1,0 +1,25 @@
+:root{--bg:#f4f6fa;--card:#fff;--ink:#1d2433;--muted:#5d6678;--line:#dde2ec;--brand:#3f51b5;--low:#2e7d32;--mod:#ef8f00;--high:#c62828;--up:#d1493f;--down:#3b7dd8}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.45}
+header{background:var(--brand);color:#fff;padding:22px 5vw}header h1{margin:0;font-size:1.5rem}.sub{margin:4px 0 0;opacity:.85}
+.warning{background:#fff4d6;border-left:6px solid #e0a100;padding:12px 5vw;font-size:.95rem}
+main{max-width:980px;margin:22px auto;padding:0 16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin-bottom:18px}
+.card h2{margin:0 0 12px;font-size:1.1rem;color:var(--brand)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px 16px}
+label{display:flex;flex-direction:column;font-size:.85rem;color:var(--muted);gap:4px}
+input,select{padding:8px 10px;border:1px solid var(--line);border-radius:6px;font-size:.95rem;color:var(--ink);background:#fff}
+input:focus,select:focus{outline:2px solid #c5cbf0}
+.toolbar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:14px;font-size:.9rem;color:var(--muted)}
+button{font-size:.95rem;border-radius:6px;cursor:pointer;padding:9px 16px;border:1px solid var(--brand)}
+.primary{background:var(--brand);color:#fff;width:100%;padding:13px;font-size:1.05rem;margin-bottom:20px}.primary:disabled{opacity:.6;cursor:wait}
+.ghost{background:#fff;color:var(--brand)}
+.hint{color:var(--muted);font-size:.88rem;margin:6px 0 10px}
+#preview{max-width:220px;margin-top:10px;border:1px solid var(--line);border-radius:6px;display:block}
+.error{border-color:#e6a3a3;background:#fff5f5}.error h2{color:var(--high)}
+.riskrow{display:flex;align-items:center;gap:14px;font-size:1.05rem}.badge{padding:7px 22px;border-radius:30px;color:#fff;font-weight:700;font-size:1.25rem}
+.Low{background:var(--low)}.Moderate{background:var(--mod)}.High{background:var(--high)}
+.bar{display:grid;grid-template-columns:90px 1fr 60px;align-items:center;gap:10px;margin:7px 0;font-size:.92rem}
+.track{background:#edf0f6;border-radius:5px;height:18px;overflow:hidden}.fill{height:100%}
+.shaprow{display:grid;grid-template-columns:minmax(150px,230px) 1fr 70px;gap:10px;align-items:center;margin:6px 0;font-size:.88rem}
+.shaprow .val{color:var(--muted);font-size:.78rem}.sbar{height:14px;border-radius:4px}
+footer{text-align:center;color:var(--muted);font-size:.8rem;padding:18px 5vw 30px}

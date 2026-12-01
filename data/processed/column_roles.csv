@@ -1,0 +1,33 @@
+Column,Modality,Role,Reason
+Patient_ID,All,IDENTIFIER,Linkage key only; would let a model memorise patients
+Age,Clinical,SAFE PRE-BIOPSY FEATURE,Available before biopsy
+Sex,Clinical,SAFE PRE-BIOPSY FEATURE,Available before biopsy
+Biopsy_Indication,Clinical,SAFE PRE-BIOPSY FEATURE,Available before biopsy
+Biopsy_Type,Clinical,NON-PREDICTIVE,Constant (all 60 'Percutaneous renal biopsy'); zero information
+Biopsy_Attempts,Clinical,EXCLUDED (intra-procedural),Known only during biopsy; excluded from main models by decision
+SLE,Clinical,SAFE PRE-BIOPSY FEATURE,Available before biopsy
+Diabetes,Clinical,SAFE PRE-BIOPSY FEATURE,Available before biopsy
+Anticoagulant_Use,Clinical,SAFE PRE-BIOPSY FEATURE,Available before biopsy
+Systolic_BP_mmHg,Clinical,SAFE PRE-BIOPSY FEATURE,Available before biopsy
+Diastolic_BP_mmHg,Clinical,SAFE PRE-BIOPSY FEATURE,Available before biopsy
+Hemoglobin_g_dL,Laboratory,SAFE PRE-BIOPSY FEATURE,Available before biopsy
+Platelets_per_uL,Laboratory,SAFE PRE-BIOPSY FEATURE,Available before biopsy
+Creatinine_mg_dL,Laboratory,SAFE PRE-BIOPSY FEATURE,Available before biopsy
+eGFR_mL_min_1_73m2,Laboratory,SAFE PRE-BIOPSY FEATURE,Available before biopsy
+PT_seconds,Laboratory,SAFE PRE-BIOPSY FEATURE,Available before biopsy
+INR,Laboratory,SAFE PRE-BIOPSY FEATURE,Available before biopsy
+aPTT_seconds,Laboratory,SAFE PRE-BIOPSY FEATURE,Available before biopsy
+Fibrinogen_mg_dL,Laboratory,SAFE PRE-BIOPSY FEATURE,Available before biopsy
+Urine_Blood,Laboratory,SAFE PRE-BIOPSY FEATURE,Available before biopsy
+Serum_Albumin_g_dL,Laboratory,SAFE PRE-BIOPSY FEATURE,Available before biopsy
+Renal_Vascularity,Ultrasound structured,SAFE PRE-BIOPSY FEATURE,Available before biopsy
+Cortical_Echogenicity,Ultrasound structured,SAFE PRE-BIOPSY FEATURE,Available before biopsy
+Cortical_Thickness_mm,Ultrasound structured,SAFE PRE-BIOPSY FEATURE,Available before biopsy
+Kidney_Size_cm,Ultrasound structured,SAFE PRE-BIOPSY FEATURE,Available before biopsy
+Demo_US_Risk_Features,Ultrasound structured,LEAKAGE,Identical to target for 60/60 patients (a label copy)
+Post_Biopsy_Bleeding_Grade,Outcome,LEAKAGE,Post-biopsy outcome
+Bleeding_Onset,Outcome,LEAKAGE,Post-biopsy outcome
+Transfusion_Required,Outcome,LEAKAGE,Post-biopsy outcome
+Intervention_Required,Outcome,LEAKAGE,Post-biopsy outcome
+Additional_Hospital_Days,Outcome,LEAKAGE,Post-biopsy outcome
+Demo_Bleeding_Risk_Label,Outcome,TARGET,Prediction target

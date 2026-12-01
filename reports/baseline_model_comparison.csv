@@ -1,0 +1,9 @@
+Model,Accuracy,Precision_macro,Recall_macro,Macro_F1,Weighted_F1,High_Recall,CV_MacroF1_mean,CV_MacroF1_std
+Logistic Regression,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0
+Random Forest,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0
+Decision Tree,1.0,1.0,1.0,1.0,1.0,1.0,0.918,0.057
+SVM (RBF),1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0
+KNN,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0
+Gradient Boosting,1.0,1.0,1.0,1.0,1.0,1.0,0.911,0.078
+XGBoost,1.0,1.0,1.0,1.0,1.0,1.0,0.897,0.082
+MLP,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0

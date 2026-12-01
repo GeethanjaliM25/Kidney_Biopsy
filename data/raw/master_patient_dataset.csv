@@ -1,0 +1,61 @@
+Patient_ID,Age,Sex,Biopsy_Indication,Biopsy_Type,Biopsy_Attempts,SLE,Diabetes,Anticoagulant_Use,Systolic_BP_mmHg,Diastolic_BP_mmHg,Hemoglobin_g_dL,Platelets_per_uL,Creatinine_mg_dL,eGFR_mL_min_1_73m2,PT_seconds,INR,aPTT_seconds,Fibrinogen_mg_dL,Urine_Blood,Serum_Albumin_g_dL,Renal_Vascularity,Cortical_Echogenicity,Cortical_Thickness_mm,Kidney_Size_cm,Demo_US_Risk_Features,Demo_Bleeding_Risk_Label
+P001,45,Male,Glomerular disease evaluation,Percutaneous renal biopsy,2,No,No,No,152,109,9.5,167794,3.86,17,14.7,1.35,46.7,185.0,2+,3.6,Abnormal,Markedly increased,5.8,8.6,High,High
+P002,32,Male,Glomerular disease evaluation,Percutaneous renal biopsy,1,No,No,No,118,78,12.0,209929,0.88,97,11.4,1.01,24.1,312.0,Negative,4.7,Normal,Normal,10.5,10.7,Low,Low
+P003,44,Female,Unexplained renal dysfunction,Percutaneous renal biopsy,1,No,No,No,124,80,13.6,245033,1.61,73,12.0,0.94,26.8,339.0,Negative,3.8,Normal,Normal,10.1,9.5,Low,Low
+P004,62,Male,Glomerular disease evaluation,Percutaneous renal biopsy,1,No,No,No,149,82,10.5,135058,3.9,14,14.2,1.37,36.6,307.0,2+,2.8,Abnormal,Increased,5.9,8.4,High,High
+P005,30,Female,Glomerular disease evaluation,Percutaneous renal biopsy,1,No,No,No,137,78,12.4,230917,1.46,90,12.5,0.99,25.8,240.0,Negative,3.8,Normal,Normal,8.4,10.3,Low,Low
+P006,23,Male,Glomerular disease evaluation,Percutaneous renal biopsy,1,No,No,No,109,77,14.0,222236,0.6,100,12.0,0.95,32.4,435.0,Negative,4.3,Normal,Normal,9.8,10.0,Low,Low
+P007,76,Female,Unexplained renal dysfunction,Percutaneous renal biopsy,1,Yes,Yes,No,172,103,9.7,107911,3.34,7,14.7,1.55,41.8,178.0,2+,2.4,Abnormal,Increased,6.3,8.3,High,High
+P008,37,Female,Unexplained renal dysfunction,Percutaneous renal biopsy,1,No,No,No,131,84,13.5,267715,1.47,73,12.2,0.99,23.0,381.0,Negative,4.1,Normal,Normal,10.2,10.6,Low,Low
+P009,62,Female,Unexplained renal dysfunction,Percutaneous renal biopsy,1,No,No,No,146,89,9.8,206116,2.14,49,12.9,1.11,32.8,356.0,Trace,3.8,Moderate,Normal,6.6,9.8,Moderate,Moderate
+P010,63,Male,Proteinuria evaluation,Percutaneous renal biopsy,2,No,No,Yes,162,92,8.7,130440,3.27,24,13.6,1.17,37.2,218.0,2+,3.4,Moderate,Increased,6.2,10.1,High,High
+P011,65,Female,Glomerular disease evaluation,Percutaneous renal biopsy,1,No,No,No,143,85,9.9,191279,2.28,57,12.9,1.11,28.5,351.0,1+,4.0,Normal,Normal,8.0,9.8,Moderate,Moderate
+P012,66,Male,Glomerular disease evaluation,Percutaneous renal biopsy,1,No,Yes,No,143,83,11.3,240701,1.93,52,12.8,1.17,28.9,368.0,Trace,3.5,Normal,Normal,7.5,10.1,Moderate,Moderate
+P013,50,Female,Proteinuria evaluation,Percutaneous renal biopsy,1,No,No,No,126,77,12.6,257524,1.8,91,11.5,1.05,32.5,354.0,Negative,4.6,Normal,Normal,8.2,10.2,Low,Low
+P014,59,Female,Unexplained renal dysfunction,Percutaneous renal biopsy,1,No,Yes,Yes,151,98,8.4,142913,3.86,16,14.9,1.22,35.0,222.0,3+,2.6,Abnormal,Markedly increased,7.1,8.4,High,High
+P015,28,Female,Systemic disease evaluation,Percutaneous renal biopsy,1,No,No,No,128,80,12.2,180000,1.03,85,11.8,0.99,30.6,343.0,Negative,3.4,Normal,Normal,8.7,11.2,Low,Low
+P016,48,Male,Unexplained renal dysfunction,Percutaneous renal biopsy,1,No,No,No,147,80,11.4,250733,1.55,50,13.9,1.06,29.8,320.0,Trace,3.3,Moderate,Increased,7.2,9.7,Moderate,Moderate
+P017,30,Male,Systemic disease evaluation,Percutaneous renal biopsy,1,No,No,No,123,77,13.3,288667,0.85,58,12.0,0.97,27.9,381.0,Negative,4.3,Normal,Normal,8.0,9.7,Low,Low
+P018,33,Female,Glomerular disease evaluation,Percutaneous renal biopsy,1,No,No,No,108,69,12.5,236723,1.21,70,11.9,1.03,32.6,370.0,Negative,4.2,Normal,Normal,9.0,10.0,Low,Low
+P019,78,Male,Glomerular disease evaluation,Percutaneous renal biopsy,1,No,No,Yes,172,103,10.5,135930,4.75,18,14.6,1.36,35.2,310.0,3+,2.5,Moderate,Markedly increased,7.3,9.8,High,High
+P020,61,Male,Glomerular disease evaluation,Percutaneous renal biopsy,1,No,Yes,No,153,85,10.2,139549,3.06,52,12.2,1.11,30.1,252.0,Trace,3.5,Moderate,Normal,6.2,9.4,Moderate,Moderate
+P021,41,Female,Proteinuria evaluation,Percutaneous renal biopsy,1,Yes,No,No,120,77,9.5,189835,2.84,49,13.0,1.17,32.4,313.0,1+,4.0,Normal,Normal,6.4,9.9,Moderate,Moderate
+P022,48,Male,Systemic disease evaluation,Percutaneous renal biopsy,1,Yes,Yes,Yes,145,105,8.6,116139,4.1,16,14.5,1.05,34.3,169.0,2+,3.4,Abnormal,Markedly increased,6.2,9.7,High,High
+P023,55,Female,Unexplained renal dysfunction,Percutaneous renal biopsy,1,No,No,No,128,85,12.7,267094,0.99,68,11.8,1.05,27.6,440.0,Negative,4.2,Normal,Normal,10.2,9.8,Low,Low
+P024,21,Female,Unexplained renal dysfunction,Percutaneous renal biopsy,2,No,No,No,113,78,13.7,274754,0.6,90,11.7,1.0,28.3,363.0,Negative,4.0,Normal,Normal,8.8,11.0,Low,Low
+P025,62,Male,Proteinuria evaluation,Percutaneous renal biopsy,1,Yes,Yes,No,136,97,9.8,166899,4.48,12,12.7,1.25,32.1,196.0,1+,3.0,Moderate,Markedly increased,6.2,7.4,High,High
+P026,80,Male,Proteinuria evaluation,Percutaneous renal biopsy,1,No,Yes,No,166,101,9.8,152348,3.55,20,13.2,1.25,37.8,236.0,2+,3.1,Abnormal,Markedly increased,5.9,7.4,High,High
+P027,45,Female,Glomerular disease evaluation,Percutaneous renal biopsy,1,No,Yes,Yes,161,93,9.9,219426,2.55,43,12.8,1.15,27.0,291.0,Trace,3.5,Moderate,Increased,6.9,11.1,Moderate,Moderate
+P028,40,Female,Unexplained renal dysfunction,Percutaneous renal biopsy,1,No,Yes,No,110,73,13.2,244913,1.29,83,11.9,0.97,29.8,405.0,Negative,4.2,Normal,Normal,10.7,10.6,Low,Low
+P029,68,Female,Unexplained renal dysfunction,Percutaneous renal biopsy,2,No,No,No,167,90,9.8,164336,3.55,22,14.1,1.23,32.5,238.0,1+,2.2,Abnormal,Markedly increased,5.9,9.0,High,High
+P030,37,Male,Glomerular disease evaluation,Percutaneous renal biopsy,1,No,No,No,142,75,10.1,203830,2.66,46,13.3,1.11,31.2,377.0,Trace,3.3,Moderate,Increased,8.3,11.0,Moderate,Moderate
+P031,63,Male,Systemic disease evaluation,Percutaneous renal biopsy,1,No,Yes,No,172,100,9.4,174332,3.02,35,12.5,1.28,34.1,262.0,2+,3.3,Abnormal,Increased,5.5,8.4,High,High
+P032,46,Male,Systemic disease evaluation,Percutaneous renal biopsy,1,No,No,No,115,78,13.4,282052,1.04,72,12.5,0.96,29.7,281.0,Negative,3.7,Normal,Normal,9.1,10.1,Low,Low
+P033,57,Female,Systemic disease evaluation,Percutaneous renal biopsy,1,Yes,No,No,181,95,8.9,155798,3.13,22,12.5,1.21,41.1,292.0,3+,3.4,Abnormal,Markedly increased,6.5,9.0,High,High
+P034,52,Female,Proteinuria evaluation,Percutaneous renal biopsy,1,Yes,Yes,No,138,96,10.1,240480,1.98,47,13.5,1.03,31.8,254.0,Trace,3.7,Moderate,Normal,6.8,9.1,Moderate,Moderate
+P035,26,Female,Unexplained renal dysfunction,Percutaneous renal biopsy,1,No,No,No,117,76,13.0,251380,1.08,85,12.3,1.07,26.5,337.0,Negative,4.1,Normal,Normal,10.4,10.8,Low,Low
+P036,68,Male,Proteinuria evaluation,Percutaneous renal biopsy,1,No,No,No,170,94,9.7,170048,4.63,20,13.9,1.38,38.2,222.0,2+,3.1,Abnormal,Markedly increased,6.8,8.7,High,High
+P037,48,Female,Systemic disease evaluation,Percutaneous renal biopsy,1,No,No,No,143,85,9.8,190477,1.21,57,12.9,1.03,28.9,201.0,Trace,3.7,Moderate,Increased,6.6,9.4,Moderate,Moderate
+P038,51,Female,Proteinuria evaluation,Percutaneous renal biopsy,1,No,Yes,No,128,94,11.3,232458,2.96,51,12.4,1.23,37.2,276.0,Trace,3.2,Moderate,Increased,8.5,9.8,Moderate,Moderate
+P039,23,Female,Systemic disease evaluation,Percutaneous renal biopsy,1,No,No,No,145,77,12.1,212311,1.37,61,12.4,0.95,29.0,384.0,Negative,3.9,Normal,Normal,10.8,11.1,Low,Low
+P040,71,Male,Glomerular disease evaluation,Percutaneous renal biopsy,1,No,Yes,No,182,93,9.3,135084,4.84,29,14.6,1.39,43.2,179.0,1+,2.9,Abnormal,Markedly increased,6.2,9.0,High,High
+P041,62,Male,Glomerular disease evaluation,Percutaneous renal biopsy,1,Yes,No,No,142,93,11.4,206279,1.99,46,12.7,1.15,26.0,373.0,Trace,3.7,Normal,Increased,5.8,9.9,Moderate,Moderate
+P042,46,Female,Glomerular disease evaluation,Percutaneous renal biopsy,1,No,Yes,No,130,82,10.0,191538,1.96,30,12.6,1.12,30.8,302.0,Trace,2.8,Moderate,Increased,7.5,10.2,Moderate,Moderate
+P043,49,Male,Proteinuria evaluation,Percutaneous renal biopsy,1,No,No,No,139,82,14.1,252633,1.53,77,11.1,0.95,30.0,270.0,Negative,4.2,Normal,Normal,9.4,11.2,Low,Low
+P044,62,Female,Systemic disease evaluation,Percutaneous renal biopsy,1,No,No,Yes,124,84,10.9,208346,1.32,46,12.8,0.97,28.2,283.0,Trace,2.9,Moderate,Normal,7.8,10.1,Moderate,Moderate
+P045,36,Female,Proteinuria evaluation,Percutaneous renal biopsy,1,No,No,No,122,76,13.0,269331,0.8,87,12.4,0.98,26.8,278.0,Negative,4.0,Normal,Normal,8.3,10.6,Low,Low
+P046,41,Female,Unexplained renal dysfunction,Percutaneous renal biopsy,1,No,No,No,133,87,13.0,234920,0.79,77,12.5,1.03,29.4,404.0,Negative,3.8,Normal,Normal,10.6,10.9,Low,Low
+P047,65,Female,Systemic disease evaluation,Percutaneous renal biopsy,1,No,No,No,136,86,10.0,223141,2.64,36,13.3,1.08,29.4,359.0,Trace,3.2,Normal,Normal,7.6,10.4,Moderate,Moderate
+P048,59,Female,Systemic disease evaluation,Percutaneous renal biopsy,1,No,Yes,Yes,167,108,10.1,156805,4.15,17,14.2,1.3,39.3,140.0,1+,3.1,Abnormal,Markedly increased,4.7,9.1,High,High
+P049,73,Female,Glomerular disease evaluation,Percutaneous renal biopsy,1,No,Yes,No,153,101,8.5,107001,4.46,14,13.1,1.33,34.6,167.0,2+,2.5,Abnormal,Increased,5.6,8.9,High,High
+P050,64,Male,Unexplained renal dysfunction,Percutaneous renal biopsy,1,No,No,No,120,93,10.2,225207,1.37,40,12.3,1.05,34.1,321.0,Trace,3.7,Normal,Increased,8.2,9.3,Moderate,Moderate
+P051,67,Female,Proteinuria evaluation,Percutaneous renal biopsy,1,No,Yes,Yes,172,87,8.9,159775,4.44,17,13.6,1.28,35.2,184.0,2+,2.4,Abnormal,Increased,6.4,8.8,High,High
+P052,23,Female,Glomerular disease evaluation,Percutaneous renal biopsy,1,No,Yes,No,119,79,12.0,237526,0.99,62,11.4,1.01,23.3,374.0,Negative,3.9,Normal,Normal,10.4,10.7,Low,Low
+P053,60,Male,Systemic disease evaluation,Percutaneous renal biopsy,1,Yes,No,No,141,77,10.5,205556,2.02,40,12.9,1.13,32.2,332.0,1+,3.5,Moderate,Normal,7.2,9.9,Moderate,Moderate
+P054,51,Male,Proteinuria evaluation,Percutaneous renal biopsy,1,Yes,No,No,142,90,11.0,213702,2.02,63,12.3,0.95,38.6,360.0,Trace,3.1,Moderate,Increased,8.5,10.0,Moderate,Moderate
+P055,49,Male,Unexplained renal dysfunction,Percutaneous renal biopsy,1,No,No,No,169,108,10.1,171533,4.08,30,13.5,1.26,39.3,172.0,2+,2.3,Abnormal,Markedly increased,5.8,8.9,High,High
+P056,47,Female,Proteinuria evaluation,Percutaneous renal biopsy,1,Yes,Yes,Yes,150,80,10.9,181123,1.79,54,13.1,1.12,29.6,223.0,1+,3.8,Moderate,Normal,7.9,9.3,Moderate,Moderate
+P057,75,Female,Proteinuria evaluation,Percutaneous renal biopsy,1,Yes,No,Yes,177,96,8.6,144548,2.66,16,13.5,1.16,41.9,168.0,1+,3.2,Abnormal,Markedly increased,5.4,7.0,High,High
+P058,38,Male,Unexplained renal dysfunction,Percutaneous renal biopsy,2,No,Yes,No,147,84,10.9,218023,1.76,50,12.0,1.0,33.1,298.0,Trace,3.2,Moderate,Increased,7.7,10.5,Moderate,Moderate
+P059,26,Female,Unexplained renal dysfunction,Percutaneous renal biopsy,1,No,No,No,124,68,13.9,239019,0.92,97,11.9,0.93,26.3,358.0,Negative,3.4,Normal,Normal,9.8,10.9,Low,Low
+P060,63,Male,Unexplained renal dysfunction,Percutaneous renal biopsy,1,Yes,Yes,No,184,95,8.4,147072,3.7,21,14.5,1.31,38.6,252.0,1+,2.6,Abnormal,Markedly increased,4.7,8.3,High,High

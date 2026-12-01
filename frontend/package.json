@@ -1,0 +1,9 @@
+{
+  "name": "bleeding-risk-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static HTML/CSS/JS frontend (no build step). The FastAPI backend also serves it at /ui/.",
+  "scripts": {
+    "start": "python -m http.server 5173"
+  }
+}

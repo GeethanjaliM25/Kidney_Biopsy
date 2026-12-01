@@ -1,0 +1,25 @@
+Model,Class,Precision,Recall,F1
+Logistic Regression,Low,1.0,1.0,1.0
+Logistic Regression,Moderate,1.0,1.0,1.0
+Logistic Regression,High,1.0,1.0,1.0
+Random Forest,Low,1.0,1.0,1.0
+Random Forest,Moderate,1.0,1.0,1.0
+Random Forest,High,1.0,1.0,1.0
+Decision Tree,Low,1.0,1.0,1.0
+Decision Tree,Moderate,1.0,1.0,1.0
+Decision Tree,High,1.0,1.0,1.0
+SVM (RBF),Low,1.0,1.0,1.0
+SVM (RBF),Moderate,1.0,1.0,1.0
+SVM (RBF),High,1.0,1.0,1.0
+KNN,Low,1.0,1.0,1.0
+KNN,Moderate,1.0,1.0,1.0
+KNN,High,1.0,1.0,1.0
+Gradient Boosting,Low,1.0,1.0,1.0
+Gradient Boosting,Moderate,1.0,1.0,1.0
+Gradient Boosting,High,1.0,1.0,1.0
+XGBoost,Low,1.0,1.0,1.0
+XGBoost,Moderate,1.0,1.0,1.0
+XGBoost,High,1.0,1.0,1.0
+MLP,Low,1.0,1.0,1.0
+MLP,Moderate,1.0,1.0,1.0
+MLP,High,1.0,1.0,1.0

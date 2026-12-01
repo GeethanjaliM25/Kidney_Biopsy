@@ -1,0 +1,287 @@
+{
+ "patients": [
+  {
+   "patient_id": "P002",
+   "true": "Low",
+   "fusion": "Low",
+   "probabilities": {
+    "Low": 0.9003,
+    "Moderate": 0.0953,
+    "High": 0.0043
+   },
+   "tabular_only": "Low",
+   "top_features": [
+    "Cortical_Thickness_mm",
+    "eGFR_mL_min_1_73m2",
+    "Ultrasound image (CNN)",
+    "Serum_Albumin_g_dL"
+   ]
+  },
+  {
+   "patient_id": "P003",
+   "true": "Low",
+   "fusion": "Low",
+   "probabilities": {
+    "Low": 0.93,
+    "Moderate": 0.0598,
+    "High": 0.0102
+   },
+   "tabular_only": "Low",
+   "top_features": [
+    "Ultrasound image (CNN)",
+    "Hemoglobin_g_dL",
+    "Cortical_Thickness_mm",
+    "INR"
+   ]
+  },
+  {
+   "patient_id": "P016",
+   "true": "Moderate",
+   "fusion": "Moderate",
+   "probabilities": {
+    "Low": 0.0985,
+    "Moderate": 0.8259,
+    "High": 0.0755
+   },
+   "tabular_only": "Moderate",
+   "top_features": [
+    "Ultrasound image (CNN)",
+    "Urine_Blood",
+    "eGFR_Category",
+    "Renal_Vascularity"
+   ]
+  },
+  {
+   "patient_id": "P022",
+   "true": "High",
+   "fusion": "High",
+   "probabilities": {
+    "Low": 0.014,
+    "Moderate": 0.103,
+    "High": 0.883
+   },
+   "tabular_only": "High",
+   "top_features": [
+    "Ultrasound image (CNN)",
+    "Diastolic_BP_mmHg",
+    "Platelets_per_uL",
+    "PT_seconds"
+   ]
+  },
+  {
+   "patient_id": "P025",
+   "true": "High",
+   "fusion": "High",
+   "probabilities": {
+    "Low": 0.0179,
+    "Moderate": 0.2053,
+    "High": 0.7768
+   },
+   "tabular_only": "High",
+   "top_features": [
+    "Ultrasound image (CNN)",
+    "Kidney_Size_cm",
+    "Creatinine_mg_dL",
+    "eGFR_mL_min_1_73m2"
+   ]
+  },
+  {
+   "patient_id": "P027",
+   "true": "Moderate",
+   "fusion": "Moderate",
+   "probabilities": {
+    "Low": 0.0613,
+    "Moderate": 0.8201,
+    "High": 0.1186
+   },
+   "tabular_only": "Moderate",
+   "top_features": [
+    "Ultrasound image (CNN)",
+    "Urine_Blood",
+    "Renal_Vascularity",
+    "aPTT_seconds"
+   ]
+  },
+  {
+   "patient_id": "P028",
+   "true": "Low",
+   "fusion": "Low",
+   "probabilities": {
+    "Low": 0.9287,
+    "Moderate": 0.0679,
+    "High": 0.0035
+   },
+   "tabular_only": "Low",
+   "top_features": [
+    "Ultrasound image (CNN)",
+    "Cortical_Thickness_mm",
+    "Hemoglobin_g_dL",
+    "eGFR_mL_min_1_73m2"
+   ]
+  },
+  {
+   "patient_id": "P031",
+   "true": "High",
+   "fusion": "High",
+   "probabilities": {
+    "Low": 0.0169,
+    "Moderate": 0.1249,
+    "High": 0.8581
+   },
+   "tabular_only": "High",
+   "top_features": [
+    "Ultrasound image (CNN)",
+    "MAP_mmHg",
+    "Systolic_BP_mmHg",
+    "Diastolic_BP_mmHg"
+   ]
+  },
+  {
+   "patient_id": "P034",
+   "true": "Moderate",
+   "fusion": "Moderate",
+   "probabilities": {
+    "Low": 0.044,
+    "Moderate": 0.8977,
+    "High": 0.0583
+   },
+   "tabular_only": "Moderate",
+   "top_features": [
+    "Ultrasound image (CNN)",
+    "Urine_Blood",
+    "eGFR_Category",
+    "Renal_Vascularity"
+   ]
+  },
+  {
+   "patient_id": "P046",
+   "true": "Low",
+   "fusion": "Low",
+   "probabilities": {
+    "Low": 0.9214,
+    "Moderate": 0.0668,
+    "High": 0.0118
+   },
+   "tabular_only": "Low",
+   "top_features": [
+    "Ultrasound image (CNN)",
+    "Cortical_Thickness_mm",
+    "Hemoglobin_g_dL",
+    "eGFR_mL_min_1_73m2"
+   ]
+  },
+  {
+   "patient_id": "P048",
+   "true": "High",
+   "fusion": "High",
+   "probabilities": {
+    "Low": 0.004,
+    "Moderate": 0.0404,
+    "High": 0.9556
+   },
+   "tabular_only": "High",
+   "top_features": [
+    "Ultrasound image (CNN)",
+    "Diastolic_BP_mmHg",
+    "MAP_mmHg",
+    "Fibrinogen_mg_dL"
+   ]
+  },
+  {
+   "patient_id": "P054",
+   "true": "Moderate",
+   "fusion": "Moderate",
+   "probabilities": {
+    "Low": 0.1183,
+    "Moderate": 0.8162,
+    "High": 0.0655
+   },
+   "tabular_only": "Moderate",
+   "top_features": [
+    "Ultrasound image (CNN)",
+    "Urine_Blood",
+    "Renal_Vascularity",
+    "eGFR_Category"
+   ]
+  }
+ ],
+ "invalid": [
+  {
+   "case": "missing Age",
+   "status": 422,
+   "errors": [
+    "Age is missing"
+   ]
+  },
+  {
+   "case": "missing Hemoglobin",
+   "status": 422,
+   "errors": [
+    "Hemoglobin_g_dL is missing"
+   ]
+  },
+  {
+   "case": "invalid INR",
+   "status": 422,
+   "errors": [
+    "INR: 25 is outside the plausible range [0.5, 8]"
+   ]
+  },
+  {
+   "case": "unknown categorical",
+   "status": 422,
+   "errors": [
+    "Renal_Vascularity: unknown value 'Purple' (allowed: ['Abnormal', 'Moderate', 'Normal'])"
+   ]
+  },
+  {
+   "case": "missing Patient_ID",
+   "status": 422,
+   "errors": [
+    "Patient_ID is missing or empty"
+   ]
+  },
+  {
+   "case": "diastolic >= systolic",
+   "status": 422,
+   "errors": [
+    "Diastolic_BP_mmHg must be lower than Systolic_BP_mmHg"
+   ]
+  },
+  {
+   "case": "missing ultrasound image",
+   "status": 422,
+   "errors": [
+    "Ultrasound image is missing"
+   ]
+  },
+  {
+   "case": "wrong image type (GIF)",
+   "status": 422,
+   "errors": [
+    "Unsupported image type 'GIF' (allowed: PNG, JPEG)"
+   ]
+  },
+  {
+   "case": "corrupt file named .png",
+   "status": 422,
+   "errors": [
+    "Ultrasound image is unreadable or not an image file"
+   ]
+  },
+  {
+   "case": "patient_json not JSON",
+   "status": 422,
+   "errors": [
+    "patient_json is not valid JSON"
+   ]
+  },
+  {
+   "case": "/predict missing field",
+   "status": 422,
+   "errors": [
+    "Age is missing"
+   ]
+  }
+ ]
+}

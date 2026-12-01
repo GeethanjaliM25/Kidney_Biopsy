@@ -1,0 +1,13 @@
+Patient_ID,P_High,P_Low,P_Moderate,True,Pred
+P002,0.0019,0.9096,0.0885,Low,Low
+P003,0.0066,0.8902,0.1032,Low,Low
+P016,0.0881,0.1219,0.79,Moderate,Moderate
+P022,0.8121,0.0071,0.1808,High,High
+P025,0.6035,0.0101,0.3864,High,High
+P027,0.155,0.0628,0.7822,Moderate,Moderate
+P028,0.0015,0.9186,0.0799,Low,Low
+P031,0.7681,0.0095,0.2225,High,High
+P034,0.0888,0.06,0.8512,Moderate,Moderate
+P046,0.0082,0.8766,0.1152,Low,Low
+P048,0.9452,0.0016,0.0532,High,High
+P054,0.1066,0.1929,0.7005,Moderate,Moderate

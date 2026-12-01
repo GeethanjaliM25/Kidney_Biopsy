@@ -1,0 +1,5 @@
+Model,CV_MacroF1,CV_F1_sd,CV_HighRecall,CV_LogLoss,Test_MacroF1,Test_LogLoss,Test_MeanMaxProb,Interp_Rank
+Logistic Regression,1.0,0.0,1.0,0.2121,1.0,0.2049,0.8207,1
+SVM,1.0,0.0,1.0,0.1333,1.0,0.1571,0.8644,2
+Random Forest,1.0,0.0,1.0,0.1616,1.0,0.2046,0.8317,3
+XGBoost,0.9807,0.0409,0.9688,0.1407,1.0,0.0786,0.9264,4

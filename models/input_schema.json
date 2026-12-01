@@ -1,0 +1,140 @@
+{
+  "required_fields": [
+    "Age",
+    "Sex",
+    "Biopsy_Indication",
+    "SLE",
+    "Diabetes",
+    "Anticoagulant_Use",
+    "Systolic_BP_mmHg",
+    "Diastolic_BP_mmHg",
+    "Hemoglobin_g_dL",
+    "Platelets_per_uL",
+    "Creatinine_mg_dL",
+    "eGFR_mL_min_1_73m2",
+    "PT_seconds",
+    "INR",
+    "aPTT_seconds",
+    "Fibrinogen_mg_dL",
+    "Urine_Blood",
+    "Serum_Albumin_g_dL",
+    "Renal_Vascularity",
+    "Cortical_Echogenicity",
+    "Cortical_Thickness_mm",
+    "Kidney_Size_cm"
+  ],
+  "categories": {
+    "Sex": [
+      "Female",
+      "Male"
+    ],
+    "Biopsy_Indication": [
+      "Glomerular disease evaluation",
+      "Proteinuria evaluation",
+      "Systemic disease evaluation",
+      "Unexplained renal dysfunction"
+    ],
+    "SLE": [
+      "No",
+      "Yes"
+    ],
+    "Diabetes": [
+      "No",
+      "Yes"
+    ],
+    "Anticoagulant_Use": [
+      "No",
+      "Yes"
+    ],
+    "Urine_Blood": [
+      "1+",
+      "2+",
+      "3+",
+      "Negative",
+      "Trace"
+    ],
+    "Renal_Vascularity": [
+      "Abnormal",
+      "Moderate",
+      "Normal"
+    ],
+    "Cortical_Echogenicity": [
+      "Increased",
+      "Markedly increased",
+      "Normal"
+    ]
+  },
+  "ranges": {
+    "Age": [
+      0,
+      110
+    ],
+    "Systolic_BP_mmHg": [
+      60,
+      260
+    ],
+    "Diastolic_BP_mmHg": [
+      30,
+      150
+    ],
+    "Hemoglobin_g_dL": [
+      3,
+      20
+    ],
+    "Platelets_per_uL": [
+      5000,
+      1000000
+    ],
+    "Creatinine_mg_dL": [
+      0.1,
+      25
+    ],
+    "eGFR_mL_min_1_73m2": [
+      0,
+      150
+    ],
+    "PT_seconds": [
+      5,
+      60
+    ],
+    "INR": [
+      0.5,
+      8
+    ],
+    "aPTT_seconds": [
+      10,
+      150
+    ],
+    "Fibrinogen_mg_dL": [
+      50,
+      800
+    ],
+    "Serum_Albumin_g_dL": [
+      1,
+      6
+    ],
+    "Cortical_Thickness_mm": [
+      1,
+      30
+    ],
+    "Kidney_Size_cm": [
+      4,
+      16
+    ]
+  },
+  "class_order_model": [
+    "High",
+    "Low",
+    "Moderate"
+  ],
+  "risk_order": [
+    "Low",
+    "Moderate",
+    "High"
+  ],
+  "image_formats": [
+    "JPEG",
+    "PNG"
+  ],
+  "disclaimer": "Prototype using available dataset. Not for clinical decision-making."
+}

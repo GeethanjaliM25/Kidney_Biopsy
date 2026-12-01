@@ -1,0 +1,18 @@
+# Versions the saved models were created and tested with (Python 3.12). Pickled scikit-learn objects and .keras files
+# can fail to load under different major versions, so keep scikit-learn and keras/tensorflow pinned.
+numpy==2.5.4
+pandas==3.0.6
+scipy==1.18.1
+scikit-learn==1.9.1
+joblib==1.6.0
+xgboost==3.4.1
+shap==0.54.1
+tensorflow-cpu==2.21.0     # tensorflow==2.21.0 also works; Keras 3.15.1 is installed with it
+keras==3.15.1
+pillow==13.0.0
+matplotlib==3.11.2
+fastapi==0.165.0
+uvicorn==0.55.0
+python-multipart==0.0.34
+httpx==0.29.0              # only needed for the API tests (notebooks/phase24_api_tests.py)
+nbformat==5.11.1           # only needed to regenerate the notebooks

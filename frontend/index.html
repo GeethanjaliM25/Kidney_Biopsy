@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pre-Biopsy Bleeding Risk Stratification (Prototype)</title>
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<header>
+  <h1>Pre-Biopsy Bleeding Risk Stratification</h1>
+  <p class="sub">AI-driven data-fusion framework · renal disease · decision-support prototype</p>
+</header>
+<div class="warning" role="alert"><strong>Prototype using available dataset. Not for clinical decision-making.</strong>
+  The model was built on synthetic data; it stratifies risk and does not decide whether a biopsy should be performed.</div>
+
+<main>
+  <form id="form" novalidate>
+    <div class="toolbar">
+      <span>Load a demo patient:</span>
+      <button type="button" class="ghost" data-example="P048">Example A (dataset P048)</button>
+      <button type="button" class="ghost" data-example="P005">Example B (dataset P005)</button>
+      <button type="button" class="ghost" id="clear">Clear</button>
+    </div>
+    <div id="sections"></div>
+    <section class="card">
+      <h2>Ultrasound Image Upload</h2>
+      <p class="hint">PNG or JPEG. Without an image, the tabular-only model (clinical + laboratory + structured ultrasound) is used.</p>
+      <input type="file" id="image" accept="image/png,image/jpeg">
+      <img id="preview" alt="Ultrasound preview" hidden>
+    </section>
+    <button type="submit" id="submit" class="primary">Predict bleeding risk</button>
+  </form>
+
+  <section id="errors" class="card error" hidden>
+    <h2>Please fix the following</h2><ul id="errorList"></ul>
+  </section>
+
+  <section id="result" class="card" hidden>
+    <h2>Prediction</h2>
+    <div class="riskrow"><span>Predicted risk</span><span id="badge" class="badge"></span></div>
+    <p id="modelNote" class="hint"></p>
+    <h2>Risk Probability</h2>
+    <div id="probs"></div>
+    <h2>SHAP Explanation</h2>
+    <p class="hint">Features pushing the predicted class score up (red) or down (blue) under this model. Shows contribution to the model's prediction, <em>not</em> causation.</p>
+    <div id="shap"></div>
+    <p id="imgNote" class="hint"></p>
+  </section>
+</main>
+<footer>Prototype using available dataset. Not for clinical decision-making. Results demonstrate technical feasibility only and are not evidence of clinical effectiveness.</footer>
+<script src="src/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,77 @@
+{
+  "train": {
+    "n": 39,
+    "accuracy": 0.9743589743589743,
+    "precision_macro": 0.9761904761904763,
+    "recall_macro": 0.9743589743589745,
+    "macro_f1": 0.974320987654321,
+    "high_recall": 1.0,
+    "confusion_LowModHigh": [
+      [
+        13,
+        0,
+        0
+      ],
+      [
+        0,
+        12,
+        1
+      ],
+      [
+        0,
+        0,
+        13
+      ]
+    ]
+  },
+  "validation": {
+    "n": 9,
+    "accuracy": 1.0,
+    "precision_macro": 1.0,
+    "recall_macro": 1.0,
+    "macro_f1": 1.0,
+    "high_recall": 1.0,
+    "confusion_LowModHigh": [
+      [
+        3,
+        0,
+        0
+      ],
+      [
+        0,
+        3,
+        0
+      ],
+      [
+        0,
+        0,
+        3
+      ]
+    ]
+  },
+  "test": {
+    "n": 12,
+    "accuracy": 1.0,
+    "precision_macro": 1.0,
+    "recall_macro": 1.0,
+    "macro_f1": 1.0,
+    "high_recall": 1.0,
+    "confusion_LowModHigh": [
+      [
+        4,
+        0,
+        0
+      ],
+      [
+        0,
+        4,
+        0
+      ],
+      [
+        0,
+        0,
+        4
+      ]
+    ]
+  }
+}

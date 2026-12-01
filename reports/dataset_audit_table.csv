@@ -1,0 +1,7 @@
+File,Rows,Columns,PatientIDs,Missing,Duplicates
+clinical_data.csv,60,11,60,0,0
+laboratory_data.csv,60,11,60,0,0
+ultrasound_metadata.csv,60,6,60,0,0
+bleeding_outcomes.csv,60,7,60,0,0
+master_patient_dataset.csv,60,27,60,0,0
+data_dictionary.csv,18,4,n/a,0,0

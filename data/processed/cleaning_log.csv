@@ -1,0 +1,13 @@
+Step,Finding,Action
+Missing values,none found,no imputation applied to the data itself; imputers are fitted on train only in Phase 8
+Duplicate rows,0,none removed
+Duplicate Patient_ID,0,none removed
+Whitespace stripped in categorical columns,0,no change needed
+Case-variant categories,none,no merging needed
+Non-numeric dtype in numeric columns,none,no conversion needed
+Impossible values,none,none removed
+Outliers,1 flagged in 1 feature(s),"kept: values are plausible, StandardScaler/tree models tolerate them"
+Derived: MAP_mmHg,(SBP + 2*DBP)/3,from clinical BP only
+Derived: Pulse_Pressure_mmHg,SBP - DBP,from clinical BP only
+Derived: eGFR_Category,KDIGO G1-G5 bins on eGFR,from lab eGFR only
+Not derivable,BMI,height/weight not in dataset

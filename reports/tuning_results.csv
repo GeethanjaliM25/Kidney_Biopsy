@@ -1,0 +1,5 @@
+Model,CV_MacroF1,Test_Accuracy,Test_MacroF1,High_Recall,Combos,Tied_at_best,Best_params
+Logistic Regression,1.0,1.0,1.0,1.0,6,6,"{'C': 0.1, 'solver': 'lbfgs'}"
+SVM,1.0,1.0,1.0,1.0,12,12,"{'C': 0.1, 'gamma': 'scale', 'kernel': 'linear'}"
+Random Forest,1.0,1.0,1.0,1.0,24,24,"{'max_depth': None, 'min_samples_leaf': 1, 'min_samples_split': 2, 'n_estimators': 100}"
+XGBoost,1.0,1.0,1.0,1.0,32,1,"{'colsample_bytree': 0.8, 'learning_rate': 0.05, 'max_depth': 3, 'n_estimators': 200, 'subsample': 0.8}"

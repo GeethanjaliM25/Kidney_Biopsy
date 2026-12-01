@@ -1,0 +1,19 @@
+Field,Modality,Meaning,Example/Unit
+Patient_ID,All,Unique synthetic patient identifier linking every modality/outcome,P001...P060
+Age,Clinical,Age in years,Integer
+Sex,Clinical,Synthetic demo sex field,Male/Female
+SLE,Clinical,Synthetic SLE history field,Yes/No
+Hemoglobin_g_dL,Lab,Hemoglobin demo value,g/dL
+Platelets_per_uL,Lab,Platelet count demo value,per µL
+Creatinine_mg_dL,Lab,Serum creatinine demo value,mg/dL
+eGFR_mL_min_1_73m2,Lab,eGFR demo value,mL/min/1.73m²
+PT_seconds,Lab,Prothrombin time demo value,seconds
+INR,Lab,INR demo value,ratio
+aPTT_seconds,Lab,Activated partial thromboplastin time demo value,seconds
+Fibrinogen_mg_dL,Lab,Fibrinogen demo value,mg/dL
+Renal_Vascularity,Ultrasound,Synthetic structured imaging feature,Normal/Moderate/Abnormal
+Cortical_Echogenicity,Ultrasound,Synthetic structured imaging feature,Normal/Increased/Markedly increased
+Cortical_Thickness_mm,Ultrasound,Synthetic structured imaging feature,mm
+Kidney_Size_cm,Ultrasound,Synthetic structured imaging feature,cm
+Demo_Bleeding_Risk_Label,Target,Synthetic prototype classification target,Low/Moderate/High
+Post_Biopsy_Bleeding_Grade,Outcome,Synthetic demo post-biopsy outcome,None/Minor/Major

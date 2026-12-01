@@ -1,0 +1,9 @@
+Variant,Model,Accuracy,Precision,Recall,MacroF1,WeightedF1,HighRecall,CV_MacroF1,CV_sd
+A,Logistic Regression,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0
+A,Random Forest,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0
+A,XGBoost,1.0,1.0,1.0,1.0,1.0,1.0,0.9788,0.0367
+A,MLP,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0
+B,Logistic Regression,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0
+B,Random Forest,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0
+B,XGBoost,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0
+B,MLP,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0

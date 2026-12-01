@@ -1,0 +1,61 @@
+Patient_ID,Age,Sex,Biopsy_Indication,Biopsy_Type,Biopsy_Attempts,SLE,Diabetes,Anticoagulant_Use,Systolic_BP_mmHg,Diastolic_BP_mmHg
+P001,45,Male,Glomerular disease evaluation,Percutaneous renal biopsy,2,No,No,No,152,109
+P002,32,Male,Glomerular disease evaluation,Percutaneous renal biopsy,1,No,No,No,118,78
+P003,44,Female,Unexplained renal dysfunction,Percutaneous renal biopsy,1,No,No,No,124,80
+P004,62,Male,Glomerular disease evaluation,Percutaneous renal biopsy,1,No,No,No,149,82
+P005,30,Female,Glomerular disease evaluation,Percutaneous renal biopsy,1,No,No,No,137,78
+P006,23,Male,Glomerular disease evaluation,Percutaneous renal biopsy,1,No,No,No,109,77
+P007,76,Female,Unexplained renal dysfunction,Percutaneous renal biopsy,1,Yes,Yes,No,172,103
+P008,37,Female,Unexplained renal dysfunction,Percutaneous renal biopsy,1,No,No,No,131,84
+P009,62,Female,Unexplained renal dysfunction,Percutaneous renal biopsy,1,No,No,No,146,89
+P010,63,Male,Proteinuria evaluation,Percutaneous renal biopsy,2,No,No,Yes,162,92
+P011,65,Female,Glomerular disease evaluation,Percutaneous renal biopsy,1,No,No,No,143,85
+P012,66,Male,Glomerular disease evaluation,Percutaneous renal biopsy,1,No,Yes,No,143,83
+P013,50,Female,Proteinuria evaluation,Percutaneous renal biopsy,1,No,No,No,126,77
+P014,59,Female,Unexplained renal dysfunction,Percutaneous renal biopsy,1,No,Yes,Yes,151,98
+P015,28,Female,Systemic disease evaluation,Percutaneous renal biopsy,1,No,No,No,128,80
+P016,48,Male,Unexplained renal dysfunction,Percutaneous renal biopsy,1,No,No,No,147,80
+P017,30,Male,Systemic disease evaluation,Percutaneous renal biopsy,1,No,No,No,123,77
+P018,33,Female,Glomerular disease evaluation,Percutaneous renal biopsy,1,No,No,No,108,69
+P019,78,Male,Glomerular disease evaluation,Percutaneous renal biopsy,1,No,No,Yes,172,103
+P020,61,Male,Glomerular disease evaluation,Percutaneous renal biopsy,1,No,Yes,No,153,85
+P021,41,Female,Proteinuria evaluation,Percutaneous renal biopsy,1,Yes,No,No,120,77
+P022,48,Male,Systemic disease evaluation,Percutaneous renal biopsy,1,Yes,Yes,Yes,145,105
+P023,55,Female,Unexplained renal dysfunction,Percutaneous renal biopsy,1,No,No,No,128,85
+P024,21,Female,Unexplained renal dysfunction,Percutaneous renal biopsy,2,No,No,No,113,78
+P025,62,Male,Proteinuria evaluation,Percutaneous renal biopsy,1,Yes,Yes,No,136,97
+P026,80,Male,Proteinuria evaluation,Percutaneous renal biopsy,1,No,Yes,No,166,101
+P027,45,Female,Glomerular disease evaluation,Percutaneous renal biopsy,1,No,Yes,Yes,161,93
+P028,40,Female,Unexplained renal dysfunction,Percutaneous renal biopsy,1,No,Yes,No,110,73
+P029,68,Female,Unexplained renal dysfunction,Percutaneous renal biopsy,2,No,No,No,167,90
+P030,37,Male,Glomerular disease evaluation,Percutaneous renal biopsy,1,No,No,No,142,75
+P031,63,Male,Systemic disease evaluation,Percutaneous renal biopsy,1,No,Yes,No,172,100
+P032,46,Male,Systemic disease evaluation,Percutaneous renal biopsy,1,No,No,No,115,78
+P033,57,Female,Systemic disease evaluation,Percutaneous renal biopsy,1,Yes,No,No,181,95
+P034,52,Female,Proteinuria evaluation,Percutaneous renal biopsy,1,Yes,Yes,No,138,96
+P035,26,Female,Unexplained renal dysfunction,Percutaneous renal biopsy,1,No,No,No,117,76
+P036,68,Male,Proteinuria evaluation,Percutaneous renal biopsy,1,No,No,No,170,94
+P037,48,Female,Systemic disease evaluation,Percutaneous renal biopsy,1,No,No,No,143,85
+P038,51,Female,Proteinuria evaluation,Percutaneous renal biopsy,1,No,Yes,No,128,94
+P039,23,Female,Systemic disease evaluation,Percutaneous renal biopsy,1,No,No,No,145,77
+P040,71,Male,Glomerular disease evaluation,Percutaneous renal biopsy,1,No,Yes,No,182,93
+P041,62,Male,Glomerular disease evaluation,Percutaneous renal biopsy,1,Yes,No,No,142,93
+P042,46,Female,Glomerular disease evaluation,Percutaneous renal biopsy,1,No,Yes,No,130,82
+P043,49,Male,Proteinuria evaluation,Percutaneous renal biopsy,1,No,No,No,139,82
+P044,62,Female,Systemic disease evaluation,Percutaneous renal biopsy,1,No,No,Yes,124,84
+P045,36,Female,Proteinuria evaluation,Percutaneous renal biopsy,1,No,No,No,122,76
+P046,41,Female,Unexplained renal dysfunction,Percutaneous renal biopsy,1,No,No,No,133,87
+P047,65,Female,Systemic disease evaluation,Percutaneous renal biopsy,1,No,No,No,136,86
+P048,59,Female,Systemic disease evaluation,Percutaneous renal biopsy,1,No,Yes,Yes,167,108
+P049,73,Female,Glomerular disease evaluation,Percutaneous renal biopsy,1,No,Yes,No,153,101
+P050,64,Male,Unexplained renal dysfunction,Percutaneous renal biopsy,1,No,No,No,120,93
+P051,67,Female,Proteinuria evaluation,Percutaneous renal biopsy,1,No,Yes,Yes,172,87
+P052,23,Female,Glomerular disease evaluation,Percutaneous renal biopsy,1,No,Yes,No,119,79
+P053,60,Male,Systemic disease evaluation,Percutaneous renal biopsy,1,Yes,No,No,141,77
+P054,51,Male,Proteinuria evaluation,Percutaneous renal biopsy,1,Yes,No,No,142,90
+P055,49,Male,Unexplained renal dysfunction,Percutaneous renal biopsy,1,No,No,No,169,108
+P056,47,Female,Proteinuria evaluation,Percutaneous renal biopsy,1,Yes,Yes,Yes,150,80
+P057,75,Female,Proteinuria evaluation,Percutaneous renal biopsy,1,Yes,No,Yes,177,96
+P058,38,Male,Unexplained renal dysfunction,Percutaneous renal biopsy,2,No,Yes,No,147,84
+P059,26,Female,Unexplained renal dysfunction,Percutaneous renal biopsy,1,No,No,No,124,68
+P060,63,Male,Unexplained renal dysfunction,Percutaneous renal biopsy,1,Yes,Yes,No,184,95

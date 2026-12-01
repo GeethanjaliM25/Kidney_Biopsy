@@ -1,0 +1,13 @@
+System,Model,Features,Accuracy,MacroF1,HighRecall,TestLogLoss,CV_MacroF1,CV_LogLoss
+1. Clinical + Lab,Logistic Regression,37,1.0,1.0,1.0,0.2716,1.0,0.2372
+1. Clinical + Lab,Random Forest,37,1.0,1.0,1.0,0.2144,1.0,0.1601
+1. Clinical + Lab,XGBoost,37,1.0,1.0,1.0,0.0771,0.9742,0.1517
+2. Clinical + Lab + Structured US,Logistic Regression,45,1.0,1.0,1.0,0.2049,1.0,0.2113
+2. Clinical + Lab + Structured US,Random Forest,45,1.0,1.0,1.0,0.2002,1.0,0.1647
+2. Clinical + Lab + Structured US,XGBoost,45,1.0,1.0,1.0,0.0727,0.9623,0.1551
+"3a. Full fusion (CNN embedding, deployed)",Logistic Regression,109,1.0,1.0,1.0,0.0533,1.0,0.0517
+"3a. Full fusion (CNN embedding, deployed)",Random Forest,109,1.0,1.0,1.0,0.0317,1.0,0.0508
+"3a. Full fusion (CNN embedding, deployed)",XGBoost,109,1.0,1.0,1.0,0.0477,0.9788,0.1282
+3b. Full fusion (out-of-fold CNN probs),Logistic Regression,48,1.0,1.0,1.0,0.1341,1.0,0.1434
+3b. Full fusion (out-of-fold CNN probs),Random Forest,48,1.0,1.0,1.0,0.15,1.0,0.1301
+3b. Full fusion (out-of-fold CNN probs),XGBoost,48,1.0,1.0,1.0,0.0528,1.0,0.119
