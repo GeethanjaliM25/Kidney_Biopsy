@@ -1,4 +1,4 @@
-# AI-Driven Data-Fusion Framework for Pre-Biopsy Bleeding Risk Stratification in Renal Disease Patients
+# AI-Driven Data-Fusion Framework for Pre-Biopsy Bleeding Risk Stratification in Renal Disease Patients 
 
 > **Prototype using available dataset. Not for clinical decision-making.**
 > The dataset is **synthetic**. The current results demonstrate technical feasibility of the proposed pipeline and are not evidence of clinical effectiveness.
